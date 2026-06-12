@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page design</title>
+    <style>
+      .landing-page {
+        /* parent */
+        margin: auto;
+        width: 1000px;
+        height: 600px;
+        border: 2px solid black;
+        border-radius: 8px;
+        /* grid design */
+        display: grid;
+        grid-template-columns: 250px 250px 250px 250px;
+        grid-template-rows: repeat(3, 200px);
+      }
+
+      .landing-page > div {
+        border: 1px solid black;
+        display: grid;
+        place-items: center;
+        font-size: 50px;
+      }
+      .header {
+        background-color: orange;
+        /* columns */
+        grid-column-start: 1;
+        grid-column-end: span 4;
+        /* rows */
+        grid-row-start: 1;
+        grid-row-end: span 1;
+      }
+
+      .footer {
+        background-color: lightgreen;
+        /* columns  */
+        grid-column-start: 1;
+        grid-column-end: span 4;
+        /* rows */
+        grid-row-start: 3;
+        grid-row-end: span 1;
+      }
+
+      .main {
+        background-color: lightskyblue;
+        display: grid;
+        place-items: center;
+      }
+
+      .sidebar {
+        background-color: lightcoral;
+        display: grid;
+        place-items: center;
+      }
+
+      .empty {
+        display: grid;
+        place-items: center;
+      }
+      .content {
+        display: grid;
+        grid-template-columns: 500px 250px 250px;
+        grid-template-rows: 250px;
+      }
+      .content > div {
+        height: 250px;
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="landing-page">
+      <!-- 3 grids -->
+      <!-- header -->
+      <div class="header">header</div>
+      <!-- content -->
+      <div class="content">
+        <div class="main">main</div>
+        <div class="empty">empty</div>
+        <div class="sidebar">sidebar</div>
+      </div>
+      <!-- footer -->
+      <div class="footer">footer</div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+/* parent/content */
+ nav{
+    height: 120ppx;
+    display: flex;
+    border:1px solid black ;
+    color: white;
+    justify-content:start ;
+}
+.section-b-loop{
+    background-color: rgb(202,63,63);
+    flex-grow: 1;
+    flex-basis: 250px;
+}
+.menu-items{
+    background-color: rgb(88,102,262);
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+ .actions{
+    background-color:rgb(98,252,3) ;
+    flex-grow: 1;
+ }

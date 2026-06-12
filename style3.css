@@ -1,0 +1,47 @@
+input:placeholder{
+    text-transform: lowercase;
+}    
+p::before {
+  content: "First Word";
+  color: rgb(255, 255, 255);
+  background-color: #000000;
+}
+
+p::after {
+  content: "Last Word";
+  color: rgb(255, 255, 255);
+  background-color: #000000;
+}
+
+p::first-letter {
+  /* It will select your first letter and modifies the Styling */
+  font-size: 32px;
+}
+
+p::first-line {
+  color: purple;
+}
+div::first-letter {
+  font-size: 44px;      
+  color: red;
+}
+
+p::selection {
+  background-color: yellow;
+  color: rgb(255, 0, 174);
+}
+div{
+    background-color: blue;
+    color:white;
+}
+div :hover{
+    background-color:red;
+}
+input{
+    margin-top: 15px;
+    ma
+}
+input.focus{
+    background-color: palevioletred;
+    border: 1px solid violet;
+}
